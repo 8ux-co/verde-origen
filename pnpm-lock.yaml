@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@8ux-co/eelzap':
-        specifier: ^0.11.4
-        version: 0.11.4(next@16.4.6(@types/node@22.20.5)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(react@19.3.0)
+        specifier: ^0.13.1
+        version: 0.13.1(next@16.4.6(@types/node@22.20.5)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(react@19.3.0)
       next:
         specifier: 16.4.6
         version: 16.4.6(@types/node@22.20.5)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
@@ -71,8 +71,8 @@ packages:
       react:
         optional: true
 
-  '@8ux-co/eelzap@0.11.4':
-    resolution: {integrity: sha512-b9gZH+MukVtVGMPJTCZNQGKeUlzNy+sJ8mS6oJYAo3wLxTpppayrQJOI/Frzf3tWExCgetS7sHXG+zu+LWG/hg==}
+  '@8ux-co/eelzap@0.13.1':
+    resolution: {integrity: sha512-JB4LiGirnonna/xxP4+LAxHhhxORPtIhATw0mmXMWb9fVyUOfmBf3dF3y+xKDwyvyBDnf9en5LgqYJUGihgGiQ==}
     engines: {node: '>=18'}
     peerDependencies:
       next: '>=14'
@@ -1350,7 +1350,7 @@ snapshots:
       next: 16.4.6(@types/node@22.20.5)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       react: 19.3.0
 
-  '@8ux-co/eelzap@0.11.4(next@16.4.6(@types/node@22.20.5)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(react@19.3.0)':
+  '@8ux-co/eelzap@0.13.1(next@16.4.6(@types/node@22.20.5)(react-dom@19.3.0(react@19.3.0))(react@19.3.0))(react@19.3.0)':
     optionalDependencies:
       next: 16.4.6(@types/node@22.20.5)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       react: 19.3.0
